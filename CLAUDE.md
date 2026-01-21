@@ -1,5 +1,7 @@
 # Claude Code - Repository Guide
 
+**DONT MERGE THIS**
+
 This file provides context and guidelines for AI assistants working with the TEAM (Temporary Elevated Access Management) repository.
 
 ## Repository Overview
